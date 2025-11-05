@@ -1,4 +1,4 @@
-// File: C:\Users\Dell\CascadeProjects\home-solution\apps\web\app\admin\cities\page.tsx
+// File: c:\Users\pc\Desktop\home-solution\apps\web\app\admin\cities\page.tsx
 import * as entry from '../../../../../app/admin/cities/page.js'
 import type { ResolvingMetadata, ResolvingViewport } from 'next/dist/lib/metadata/types/metadata-interface.js'
 
